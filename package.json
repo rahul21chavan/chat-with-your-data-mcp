@@ -1,0 +1,45 @@
+{
+  "name": "chat-with-your-data-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An MCP app that lets an AI assistant answer questions about a database with read-only SQL and interactive charts drawn inside the chat. No AI key needed.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Rahul Chavan",
+  "bin": {
+    "chat-with-your-data": "build/stdio.mjs"
+  },
+  "files": [
+    "build",
+    "dist"
+  ],
+  "engines": {
+    "node": "22.x || 24.x"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepare": "npm run build",
+    "start": "node build/local.mjs",
+    "dev": "npm run build && npm start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "dataset": "node scripts/build-dataset.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@modelcontextprotocol/core": "^2.6.0",
+    "@modelcontextprotocol/ext-apps": "^2.2.0",
+    "@modelcontextprotocol/node": "^2.1.3",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^24.19.5",
+    "@types/sql.js": "^1.16.1",
+    "esbuild": "^0.28.2",
+    "mcp-sdk-v1": "npm:@modelcontextprotocol/sdk@^1.32.3",
+    "sql.js": "^1.17.0",
+    "typescript": "~5.9",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  }
+}
