@@ -2,10 +2,13 @@
 
 **Ask an AI assistant about a database in plain English and get an interactive chart inside the chat.** This is a [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server with an [MCP Apps](https://modelcontextprotocol.io/extensions/apps/overview) view. The assistant writes the SQL, the server runs it read-only, and the chart appears in the conversation.
 
+[![Live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://chat-with-your-data-mcp.vercel.app)
 [![CI](https://github.com/rahul21chavan/chat-with-your-data-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/rahul21chavan/chat-with-your-data-mcp/actions/workflows/ci.yml)
 ![MCP 2026-07-28](https://img.shields.io/badge/MCP-2026--07--28-257de0)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+**Live demo: [chat-with-your-data-mcp.vercel.app](https://chat-with-your-data-mcp.vercel.app)**. To use it in an assistant, connect `https://chat-with-your-data-mcp.vercel.app/mcp`.
 
 ![The question "Compare revenue and profit for each category" answered with a bar chart](docs/chart.png)
 
@@ -19,7 +22,7 @@ It costs nothing to run. The user's own assistant does the thinking, so the serv
 - **Your own files.** Run it on your computer with CSV files or a SQLite database.
 - **Works without charts too.** Assistants that cannot show MCP Apps get the same answer as text.
 
-## Try it
+## Run it yourself
 
 You need Node.js 22 or 24.
 
@@ -34,7 +37,7 @@ Open http://localhost:3000. The page is a small MCP host: it calls the real serv
 
 ## Connect an assistant
 
-**Claude, with a hosted copy.** [Deploy it](#deploy-for-free) first. In Claude, open [Connectors](https://claude.ai/customize/connectors), choose Add, then Add custom connector. Paste `https://your-site.vercel.app/mcp` and choose No sign-in. The free plan [allows one custom connector](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp).
+**Claude, with the hosted demo.** In Claude, open [Connectors](https://claude.ai/customize/connectors), choose Add, then Add custom connector. Paste `https://chat-with-your-data-mcp.vercel.app/mcp` and choose No sign-in. The free plan [allows one custom connector](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp).
 
 **Claude Desktop, on your computer.** Open Settings, Developer, Edit Config, and add this with your own path. Then restart the app.
 
